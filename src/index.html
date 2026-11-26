@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1" />
-  <title>About Misaka13514</title>
+  <title>About TheDeathDragon</title>
   <meta name="theme-color" content="#663399" />
   <link rel="apple-touch-icon" sizes="180x180" href="<%= require('./assets/images/apple-touch-icon.png') %>" />
   <link rel="icon" type="image/png" sizes="32x32" href="<%= require('./assets/images/favicon-32x32.png') %>" />
@@ -29,18 +29,6 @@
             简体中文
           </span>
         </a>
-        <a href="zht.html">
-          <span class="label">
-            🇹🇼
-            正體中文
-          </span>
-        </a>
-        <a href="ja.html">
-          <span class="label">
-            🇯🇵
-            日本語
-          </span>
-        </a>
         <a href="en.html">
           <span class="label">
             🇺🇸
@@ -56,21 +44,11 @@
               页面将在几秒钟内自动重定向。<br />
               不同的页面可能会包含不同的内容。<br />
             </p>
-            <p>
-              請選擇語言。<br />
-              頁面將在幾秒鐘內自動重定向。<br />
-              不同的頁面可能會包含不同的內容。<br />
-            </p>
           </small>
         </div>
         <div class="block grid-container grid-parent">
           <div class="split grid-50 mobile-grid-100">
             <small>
-              <p>
-                言語を選択してください。<br />
-                ページは数秒で自動的にリダイレクトされます。<br />
-                異なるページには異なるコンテンツが含まれている場合があります。<br />
-              </p>
               <p>
                 Please choose a language.<br />
                 The page will be redirected automatically in a few seconds.<br />
@@ -83,13 +61,13 @@
     </div>
 
     <div class="section footer">
-      <a class="hosting" href="https://github.com/Misaka13514/about">
+      <a class="hosting" href="https://github.com/TheDeathDragon/about">
         <i aria-hidden="true" class="mdi mdi-source-fork"></i>
-        A fork of atomicneko. Modified by Misaka13514.
+        A fork of atomicneko. Modified by TheDeathDragon.
       </a>
       <a class="hosting" href="https://apeiria.net">
         <i aria-hidden="true" class="mdi mdi-home"></i>
-        Misaka13514's homepage:
+        TheDeathDragon's homepage:
         <span class="link">apeiria.net</span>
       </a>
       <div class="hosting">
@@ -101,7 +79,7 @@
       </div>
       <div class="copyright">
         <i aria-hidden="true" class="mdi mdi-alert"></i>
-        Copyright © 2019-2025 Misaka13514. Illustrations have their own licenses.
+        Copyright © 2018-2025 TheDeathDragon. Illustrations have their own licenses.
       </div>
     </div>
   </div>
@@ -111,13 +89,7 @@
   var language = localStorage.getItem('locale') || window.navigator.language.toLowerCase() || 'en'
   localStorage.setItem('locale', language)
   if (language.indexOf("zh") !== -1) {
-    if (language.indexOf("cn") !== -1) {
-      window.location = 'zhs.html'
-    } else {
-      window.location = 'zht.html'
-    }
-  } else if (language.indexOf('ja') !== -1) {
-    window.location = 'ja.html'
+    window.location = 'zhs.html'
   } else {
     window.location = 'en.html'
   }

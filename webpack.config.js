@@ -86,21 +86,6 @@ module.exports = {
       filename: "zhs.html",
       minify,
     }),
-    new HtmlWebpackPlugin({
-      template: "zht.html",
-      filename: "zht.html",
-      minify,
-    }),
-    new HtmlWebpackPlugin({
-      template: "ja.html",
-      filename: "ja.html",
-      minify,
-    }),
-    // new HtmlWebpackPlugin({
-    //   template: "eo.html",
-    //   filename: "eo.html",
-    //   minify,
-    // }),
     new MiniCssExtractPlugin({
       filename: "[name].[contenthash:8].css",
     }),

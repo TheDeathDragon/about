@@ -1,6 +1,6 @@
 @import "~@mdi/font/css/materialdesignicons.css";
 @import "~unsemantic/assets/stylesheets/unsemantic-grid-responsive.css";
-
+@import "~@fortawesome/fontawesome-free/css/all.min.css";
 @import "stylesheets/chem-elements.css";
 @import "stylesheets/footer.css";
 @import "stylesheets/header.css";
